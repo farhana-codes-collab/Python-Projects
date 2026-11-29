@@ -8,5 +8,7 @@ while True:
     if guess == number:
         print("You won!")
         break
+    elif guess > number:
+        print("Too high!")
     else:
-        print("Try again!")
+        print("Too low!")
