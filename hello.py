@@ -1,8 +1,12 @@
-# Break & Continue - Print all Odd Numbers, when reached on 7 break the loop.
+# Number guessing game.
 
-for i in range(1,11):
-    if i % 2 == 0:
-        continue
-    if i == 7:
+import random
+number = random.randint (1,10)
+
+while True:
+    guess = int(input("Guess a number between 1 to 10:"))
+    if guess == number:
+        print("You won!")
         break
-    print (i)
+    else:
+        print("Try again!")
