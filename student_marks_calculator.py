@@ -1,7 +1,7 @@
 
 
 
-# Student Directory Using Python Functions
+# Student Report Card Using Python Functions
 
 def get_student_name():
         name = input("Enter student name: ")
@@ -14,24 +14,27 @@ def get_marks():
         science = int (input("Enter Science marks: "))
         return english , math , science
 
-
-def get_age():       
-        age = int(input("Enter your age: "))
-        return age
-
-def get_gender():
-        gender = input("Enter your gender: ")
-        return gender
-       
-
+def calculate_grade(percentage):
+        if percentage >= 80:
+                return "A"
+        elif percentage >= 70:
+                return "B"
+        elif  percentage >= 60:
+                return "C"
+        else:
+                return "Fail"
+        
+        
 
 student = get_student_name()
 marks = get_marks()
-age = get_age()
-gender = get_gender()
+total = sum(marks)
+percentage = (total/300) * 100
+grade = calculate_grade(percentage)
 
 
-print("student : " , student ) 
-print("marks :"  , marks)
-print("age :" , age)
-print("gender:" , gender)
+print("Student : " , student ) 
+print("Subject marks :"  , marks)
+print("Total marks: " , total)
+print("Percentage: " , percentage)
+print("Grade: " , grade)
