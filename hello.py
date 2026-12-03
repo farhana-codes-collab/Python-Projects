@@ -1,14 +1,26 @@
-# Number guessing game.
+# Dictionary Practice questions
+student = {}
+student["name"] = input("Enter your name:")
+student["age"] = input("Enter your age:")
+student["grade"] = input("Enter your grade:")
 
-import random
-number = random.randint (1,10)
+print(student)
 
-while True:
-    guess = int(input("Guess a number between 1 to 10:"))
-    if guess == number:
-        print("You won!")
-        break
-    elif guess > number:
-        print("Too high!")
-    else:
-        print("Too low!")
+# Q.2
+students = {
+    "student1" : {
+        "name" : "Rose",
+        "marks" : 90
+    },
+    "student2" : {
+        "name" : "Adam",
+        "marks" : 70
+    }
+}
+print(students["student1"]["marks"])
+print(students["student2"]["name"],students["student2"]["marks"])
+    
+
+
+
+
