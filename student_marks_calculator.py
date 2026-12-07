@@ -1,7 +1,7 @@
 
 
 
-# Student Report Card Using Python Functions
+# Student Marks Calculator Using Python Functions
 
 def get_student_name():
         name = input("Enter student name: ")
