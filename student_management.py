@@ -1,15 +1,15 @@
 # Student Management list
 
-# students = ["Ali" , "Sara" , "Ahmed" ]
-# students.append("Ayesha")
-# print (students)
+students = ["Ali" , "Sara" , "Ahmed" ]
+students.append("Ayesha")
+print (students)
 
-# for name in students:
-#     print( "Welcome" , name)
+for name in students:
+    print( "Welcome" , name)
 
-# students.remove("Sara")
-# print (students)
-# print (len(students))
+students.remove("Sara")
+print (students)
+print (len(students))
 
 
 # Add Students in list Using Function
